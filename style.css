@@ -114,7 +114,7 @@ h1,h2,h3,h4,p,figure { margin: 0; }
 .portrait-card::after { content: ""; position: absolute; inset: 7px; border-radius: 17px; background: linear-gradient(to top,rgba(7,10,12,.92), transparent 34%); pointer-events: none; }
 .portrait-card figcaption { position: absolute; z-index: 1; bottom: 26px; left: 26px; display: flex; flex-direction: column; gap: 4px; }
 .portrait-name { color: #fff; font-size: 22px; font-weight: 780; letter-spacing: -.045em; }
-.portrait-role { color: #d3dfd8; font-size: 9px; letter-spacing: .15em; font-weight: 800; }
+.portrait-role { color: #d3dfd8; font-size: .875rem; letter-spacing: .03em; font-weight: 700; }
 .floating-chip { position: absolute; z-index: 3; background: rgba(23,28,33,.96); color: #f4f6f2; border: 1px solid rgba(219,250,194,.18); box-shadow: 0 15px 30px rgba(0,0,0,.25); display: flex; align-items: center; }
 .chip-top { top: 51px; left: -22px; padding: 11px 16px 11px 12px; gap: 11px; border-radius: 15px; transform: rotate(-5deg); }
 .chip-icon { font-size: 29px; color: #c1f17b; line-height: 1; }
@@ -303,7 +303,7 @@ h1,h2,h3,h4,p,figure { margin: 0; }
 .contact-links { margin-top: 27px; display: flex; gap: 12px; flex-wrap: wrap; }
 .contacts-pending { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.075); border: 1px solid rgba(255,255,255,.1); padding: 11px 17px; font-size: 12px; color: #d7e3d7; border-radius: 11px; }
 .contacts-pending span { color: #c1f17b; font-size: 17px; }
-.contact-link { background: #c1f17b; color: #10180f; border: 1px solid #c1f17b; padding: 10px 16px; font-size: 12px; font-weight: 850; border-radius: 10px; display: flex; align-items: center; gap: 19px; transition: transform .2s; }
+.contact-link { background: #c1f17b; color: #10180f; border: 1px solid #c1f17b; padding: 10px 16px; min-height: 44px; font-size: .875rem; font-weight: 850; border-radius: 10px; display: flex; align-items: center; gap: 19px; transition: transform .2s; }
 .contact-link:hover { transform: translateY(-3px); }
 .contact-link.secondary { background: rgba(255,255,255,.07); color: #fff; border-color: rgba(255,255,255,.25); }
 .contact-footer { margin-top: 48px; padding-top: 25px; border-top: 1px solid rgba(255,255,255,.13); }
@@ -382,19 +382,19 @@ h1,h2,h3,h4,p,figure { margin: 0; }
   .brand-text { font-size: 18px; }
   .brand-mark { width: 34px; height: 34px; font-size: 24px; }
   .icon-button { width: 38px; height: 38px; }
-  .hero-layout { display: flex; flex-direction: column; gap: 26px; min-height: initial; padding: 62px 0 34px; }
+  .hero-layout { display: flex; flex-direction: column; gap: 26px; min-height: initial; padding: 36px 0 30px; }
   .hero-content { width: 100%; }
   .hero-topline { margin-bottom: 28px; gap: 12px; }
   .hero-hello { font-size: 14px; }
   .hero h1 { font-size: clamp(40px, 9.9vw, 65px); letter-spacing: -.078em; white-space: normal; }
-  .hero h1 br { display: none; }
-  .hero-description { margin: 22px 0 25px; font-size: 14px; line-height: 1.75; }
+
+  .hero-description { margin: 18px 0 24px; font-size: 1rem; line-height: 1.75; }
   .hero-buttons { gap: 9px; }
-  .button { min-height: 49px; padding-inline: 15px; gap: 16px; font-size: 12px; }
+  .button { min-height: 49px; padding-inline: 15px; gap: 16px; font-size: .875rem; }
   .hero-footer { margin-top: 27px; font-size: 10px; }
-  .hero-showcase { width: min(100%, 430px); margin-inline: auto; height: 445px; }
+  .hero-showcase { width: min(100%, 430px); margin-inline: auto; height: clamp(280px, 85vw, 390px); }
   .photo-background { inset: 22px 10px 11px; }
-  .portrait-card { height: 390px; width: 76%; }
+  .portrait-card { height: 90%; width: 80%; }
   .chip-top { left: -1px; top: 58px; }
   .chip-bottom { right: -2px; bottom: 29px; }
   .hero-bottom { padding: 0 0 24px; }
@@ -439,8 +439,6 @@ h1,h2,h3,h4,p,figure { margin: 0; }
   .micro-location { font-size: 9px; }
   .hero-buttons { flex-direction: column; align-items: stretch; }
   .hero-footer { font-size: 9px; }
-  .hero-showcase { height: 403px; }
-  .portrait-card { height: 357px; }
   .chip-top { transform: rotate(-5deg) scale(.9); transform-origin: left top; }.chip-bottom { transform: rotate(4deg) scale(.88); transform-origin: right bottom; }
   .specialties-inner { gap: 9px; }
   .specialties-inner span { font-size: 7px; }
