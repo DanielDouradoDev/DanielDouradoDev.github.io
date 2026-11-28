@@ -1,7 +1,4 @@
-/* PORTFÓLIO DANIEL — INTERAÇÕES
- * Para ativar seus contatos, preencha as URLs abaixo.
- * Nenhum endereço é inventado ou enviado a serviços externos.
- */
+/* Portfólio Daniel — interações */
 const PROJECTS = {
   reservei: {
     eyebrow: '01 / PROJETO ACADÊMICO', title: 'Reservei — Gestão de Reservas',
@@ -172,7 +169,6 @@ $('#dialogDone')?.addEventListener('click', closeDialog);
 dialog?.addEventListener('close', () => document.body.classList.remove('dialog-open'));
 dialog?.addEventListener('click', event => { if (event.target === dialog) closeDialog(); });
 
-// Links profissionais configuráveis; omitem-se URLs não cadastradas.
 // Revelação progressiva, navegação ativa, progresso e botão de topo.
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js-ready');
