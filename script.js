@@ -2,12 +2,6 @@
  * Para ativar seus contatos, preencha as URLs abaixo.
  * Nenhum endereço é inventado ou enviado a serviços externos.
  */
-const CONTACTS = {
-  email: '',                   // Exemplo: 'seuemail@dominio.com'
-  linkedin: '',                // Exemplo: 'https://www.linkedin.com/in/usuario/'
-  github: ''                   // Exemplo: 'https://github.com/usuario'
-};
-
 const PROJECTS = {
   reservei: {
     eyebrow: '01 / PROJETO ACADÊMICO', title: 'Reservei — Gestão de Reservas',
@@ -179,26 +173,6 @@ dialog?.addEventListener('close', () => document.body.classList.remove('dialog-o
 dialog?.addEventListener('click', event => { if (event.target === dialog) closeDialog(); });
 
 // Links profissionais configuráveis; omitem-se URLs não cadastradas.
-const contactLinks = $('#contactLinks');
-if (contactLinks) {
-  const channels = [
-    { name: 'E-mail', value: CONTACTS.email.trim(), href: CONTACTS.email.trim() ? `mailto:${CONTACTS.email.trim()}` : '', secondary: false },
-    { name: 'LinkedIn', value: CONTACTS.linkedin.trim(), href: CONTACTS.linkedin.trim(), secondary: true },
-    { name: 'GitHub', value: CONTACTS.github.trim(), href: CONTACTS.github.trim(), secondary: true }
-  ].filter(item => item.value && (item.name === 'E-mail' || /^https:\/\//i.test(item.href)));
-  if (channels.length) {
-    contactLinks.replaceChildren();
-    channels.forEach(channel => {
-      const a = document.createElement('a');
-      a.className = `contact-link${channel.secondary ? ' secondary' : ''}`;
-      a.href = channel.href;
-      if (!channel.href.startsWith('mailto:')) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-      a.textContent = channel.name + ' ↗';
-      contactLinks.append(a);
-    });
-  }
-}
-
 // Revelação progressiva, navegação ativa, progresso e botão de topo.
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js-ready');
