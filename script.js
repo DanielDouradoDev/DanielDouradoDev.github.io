@@ -11,19 +11,8 @@ const PROJECTS = {
     ], tools: ['C', 'Portugol', 'MySQL', 'MER/DER'],
     note: 'Projeto acadêmico / em desenvolvimento. A interface exibida no card é ilustrativa.'
   },
-  rota360: {
-    eyebrow: '02 / CONCEITO DE SAAS', title: 'Rota360 Intelligence',
-    lead: 'Proposta de produto para caminhoneiros e transportadoras, com foco em inteligência financeira e visibilidade sobre a rentabilidade das operações.',
-    points: [
-      'Mapeamento de dores relacionadas a custos operacionais, gestão e margens de transporte.',
-      'Definição de proposta de valor e funcionalidades de um MVP de análise financeira.',
-      'Estudo de arquitetura, entidades de dados e possíveis indicadores por rota e operação.',
-      'Investigação de diferenciais competitivos que ainda precisam ser validados em campo.'
-    ], tools: ['Produto', 'Dados', 'Arquitetura', 'SaaS'],
-    note: 'Conceito de produto; não representa plataforma comercial já lançada.'
-  },
   tea: {
-    eyebrow: '03 / PROTÓTIPO UX/UI', title: 'Direitos TEA',
+    eyebrow: '02 / PROTÓTIPO UX/UI', title: 'Direitos TEA',
     lead: 'Experiência digital voltada ao acesso mais claro e acessível a informações sobre direitos de pessoas autistas e suas famílias.',
     points: [
       'Definição de uma paleta e tipografia voltadas à legibilidade e ao contraste.',
@@ -33,28 +22,6 @@ const PROJECTS = {
     ], tools: ['Figma', 'HTML', 'CSS', 'Acessibilidade'],
     note: 'Protótipo / estudo de UX. O card contém uma ilustração da interface.'
   },
-  easypred: {
-    eyebrow: '04 / CONCEITO DE PRODUTO', title: 'EasyPred',
-    lead: 'Ideia de plataforma para ajudar a registrar e acompanhar tarefas de manutenção predial, com uma visão mais organizada de indicadores e relatórios.',
-    points: [
-      'Organização de informações de manutenção em um painel de consulta.',
-      'Exploração de indicadores para acompanhamento de demandas e registros.',
-      'Estudo de fluxos de cadastro, histórico e consulta de atividades.',
-      'Priorização da clareza dos dados e da usabilidade do produto.'
-    ], tools: ['UX', 'Dashboards', 'Produto', 'SaaS'],
-    note: 'Conceito exploratório; métricas da ilustração são fictícias.'
-  },
-  hardtech: {
-    eyebrow: '05 / CONCEITO DE IA', title: 'Hardtech IA',
-    lead: 'Estudo de um assistente capaz de organizar etapas de diagnóstico e orientar dúvidas comuns de suporte e manutenção de hardware.',
-    points: [
-      'Desenho de um fluxo de triagem de dúvidas e identificação de problemas.',
-      'Exploração de respostas estruturadas a partir dos sintomas informados.',
-      'Possibilidades de automação de etapas repetitivas de atendimento.',
-      'Reflexão sobre quando escalar a solicitação para uma pessoa especialista.'
-    ], tools: ['IA', 'Automação', 'Suporte Técnico', 'Fluxos'],
-    note: 'Estudo conceitual; não é um sistema de diagnóstico médico ou produto em produção.'
-  }
 };
 
 const $ = (selector, root = document) => root.querySelector(selector);
